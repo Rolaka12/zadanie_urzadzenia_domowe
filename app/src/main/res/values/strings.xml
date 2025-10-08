@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="urzadzenia_domowe">Urządzenia Domowe</string>
+    <string name="autor">Autor: 00000000000</string>
+    <string name="hint">Podaj nr prania 1..12</string>
+    <string name="zatwierdz">ZATWIERDŹ</string>
+    <string name="pralka">Pralka</string>
+    <string name="numer_prania">numer prania: nie podano</string>
+    <string name="odkurzacz">Odkurzacz</string>
+    <string name="odkurzacz_wylaczony">Odkurzacz wyłączony</string>
+    <string name="odkurzacz_wlaczony">Odkurzacz włączony</string>
+    <string name="odkurzacz_przycisk_wlacz">WŁĄCZ</string>
+    <string name="odkurzacz_przycisk_wylacz">WYŁĄCZ</string>
+    <string name="odkurzacz_status">Status: naładowany</string>
+</resources>
